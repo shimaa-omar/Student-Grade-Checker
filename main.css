@@ -1,0 +1,38 @@
+body{
+    background-color: white;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+.container{
+    background-color: rgb(204, 225, 204);
+    margin: 100px auto;
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 20px;
+    box-shadow: 5px 5px 10px rgb(157, 156, 156);
+}
+.title{
+    color: rgb(52, 86, 52);
+    margin-bottom: 40px;
+}
+input{
+    display: block;
+    margin: 20px auto;
+    padding: 10px;
+    border-radius: 20px;
+    width: 200px;
+}
+button{
+    width: 100px;
+    background-color: rgb(52, 86, 52);
+    color: white;
+    padding: 10px;
+    font-size: 17px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+#result{
+    color: rgb(52, 86, 52);
+    margin-top: 30px;
+}
