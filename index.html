@@ -13,8 +13,19 @@
     <div class="container">
         <h2 class="title">Student Grade Checker</h2>
         <input type="number" placeholder="Enter Your Grade" id="grade">
-        <button onclick="checkGrade()">Check</button>
+        <button id="btn">Check</button>
         <h3 id="result"></h3>
+    </div>
+    <div>
+        <h1>the difference between:onclick & addEventListener()</h1>
+        <ul>
+            <h3>Remove an event:</h3>
+            <li>can Remove addEventListener() by =>  removeEventListener()</li>
+            <li>can Remove onclick by => onclick=null</li>
+            <h3>overwrite:</h3>
+            <li>the Socend addEventListener() doesn't overwrite the first one , both will run</li>
+            <li>the Socend onclick() will overwrite the first one</li>
+        </ul>
     </div>
     <script src="./script.js"></script>
 </body>
